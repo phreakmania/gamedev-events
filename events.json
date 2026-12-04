@@ -1,19 +1,6 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "events": [
-    {
-      "id": "game-creators-2026-12",
-      "name": "Game Creators Meetup #09",
-      "start": "2026-12-10T19:00:00+01:00",
-      "end": "2026-12-10T21:00:00+01:00",
-      "venue": "SOLIT Marketing, Kutscherhaus, Roonstraße 11",
-      "city": "Köln",
-      "category": "Indie-Meetup & Networking",
-      "relevance": "Jahresabschluss-Treffen für Entwickler, Game Designer, Artists und weitere Games-Schaffende in exklusiv verfügbarer Location. Eigene Projekte und Fortschritte können gezeigt oder vorgestellt werden; im Mittelpunkt stehen Austausch, Ideen und professionelles Networking.",
-      "registration": "Zusage über Meetup; keine Anmeldefrist oder Teilnahmegebühr genannt.",
-      "deadline": null,
-      "source": "https://www.meetup.com/gamecreatorscologne/events/317524931/"
-    },
     {
       "id": "womenize-nrw-2026",
       "name": "Womenize! NRW Chapter",
@@ -41,6 +28,19 @@
       "source": "https://deutscherentwicklerpreis.de/tickets/"
     },
     {
+      "id": "game-creators-2026-12",
+      "name": "Game Creators Meetup #09",
+      "start": "2026-12-10T19:00:00+01:00",
+      "end": "2026-12-10T21:00:00+01:00",
+      "venue": "SOLIT Marketing, Kutscherhaus, Roonstraße 11",
+      "city": "Köln",
+      "category": "Indie-Meetup & Networking",
+      "relevance": "Jahresabschluss-Treffen für Entwickler, Game Designer, Artists und weitere Games-Schaffende in exklusiv verfügbarer Location. Eigene Projekte und Fortschritte können gezeigt oder vorgestellt werden; im Mittelpunkt stehen Austausch, Ideen und professionelles Networking.",
+      "registration": "Zusage über Meetup; keine Anmeldefrist oder Teilnahmegebühr genannt.",
+      "deadline": null,
+      "source": "https://www.meetup.com/gamecreatorscologne/events/317524931/"
+    },
+    {
       "id": "gamedevtreff-bochum-2027-01",
       "name": "GameDevTreff Ruhrpott",
       "start": "2027-01-12T19:00:00+01:00",
@@ -52,6 +52,19 @@
       "registration": "Zusage über Meetup; Präsentationsanmeldung vor Ort ab 19:15 Uhr.",
       "deadline": null,
       "source": "https://www.meetup.com/gamedevtreff-ruhrpott/events/xqfqwtykccbqb/"
+    },
+    {
+      "id": "gametechathon-nrw-2027",
+      "name": "GameTechathon.NRW 2027",
+      "start": "2027-01-22T00:00:00+01:00",
+      "end": "2027-01-24T23:59:59+01:00",
+      "venue": "euronova CAMPUS Hürth, An der Hasenkaule 10",
+      "city": "Hürth",
+      "category": "Game Jam",
+      "relevance": "Dreitägiger Game Jam für interdisziplinäre Teams, die zu realen wirtschaftlichen Herausforderungen einen spielbaren Prototyp entwickeln. Mit Mentoring, Showcase vor Jury und Unternehmensvertretungen, professionellem Networking sowie insgesamt 3.000 € Preisgeld; besonders geeignet, um Entwicklungs-, UX-, Game-Design- und Godot-Erfahrung praktisch einzusetzen.",
+      "registration": "Kostenfrei; mindestens 18 Jahre, fester Wohnsitz in NRW und erste Erfahrung in Games-Entwicklung, Game Design oder Storytelling. Einzelanmeldung, Teams werden vor Ort zusammengestellt; maximal 40 Teilnehmende. Verpflegung und einfache Schlafmöglichkeit vor Ort inklusive, eigene Hardware und Schlafausstattung erforderlich. Genaue Tageszeiten werden noch veröffentlicht.",
+      "deadline": "2027-01-15T23:59:59+01:00",
+      "source": "https://www.fit.fraunhofer.de/de/events/gametechathon2027.html"
     },
     {
       "id": "gamedevtreff-bochum-2027-02",
