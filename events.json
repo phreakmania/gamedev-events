@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "events": [
     {
       "id": "womenize-nrw-2026",
@@ -78,6 +78,19 @@
       "registration": "Zusage über Meetup; Präsentationsanmeldung vor Ort ab 19:15 Uhr.",
       "deadline": null,
       "source": "https://www.meetup.com/de-de/gamedevtreff-ruhrpott/"
+    },
+    {
+      "id": "gamescom-dev-2027",
+      "name": "gamescom dev 2027",
+      "start": "2027-08-23T00:00:00+02:00",
+      "end": "2027-08-24T23:59:59+02:00",
+      "venue": "Koelnmesse, Confex, Messeplatz 1",
+      "city": "Köln",
+      "category": "Entwicklerkonferenz & Networking",
+      "relevance": "Europas große Entwicklerkonferenz für Game-Studios, Indie-Teams, Publisher und Dienstleister mit Fachvorträgen, Panels, Roundtables und Workshops. Besonders relevant für Publishing-Kontakte, Marktfeedback, Geschäftsentwicklung und professionelles Networking rund um WODA oder kleinere kommerzielle Spiele.",
+      "registration": "Save-the-Date für den 23.–24. August 2027; Ticketverkauf, Preise sowie der Call for Indies und weitere Einreichungsfristen für 2027 sind auf der offiziellen Konferenzseite noch nicht veröffentlicht.",
+      "deadline": null,
+      "source": "https://dev.gamescom.global/conference/"
     }
   ]
 }
