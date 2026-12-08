@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "events": [
     {
       "id": "womenize-nrw-2026",
@@ -54,6 +54,19 @@
       "source": "https://www.meetup.com/gamedevtreff-ruhrpott/events/xqfqwtykccbqb/"
     },
     {
+      "id": "games-nrw-ki-talk-2027",
+      "name": "games.nrw im Gespräch: Game Over oder Next Level?",
+      "start": "2027-01-20T15:00:00+01:00",
+      "end": null,
+      "venue": "games.nrw-Discord",
+      "city": "Digital Only",
+      "category": "Fachaustausch & Networking",
+      "relevance": "Mitglieder-Austausch über konkrete KI-Anwendungen im Studioalltag, Prognosen und die Zukunft der Spieleentwicklung. Für WODA und kleinere kommerzielle Spiele besonders relevant, um sinnvolle KI-Einsatzfelder, Branchenakzeptanz und Risiken mit anderen NRW-Studios zu diskutieren.",
+      "registration": "Exklusiv für Mitglieder von games.nrw auf dem Verbands-Discord; laut Veranstalter haben auch außerordentliche, beitragsfreie Mitglieder Zugang. Eine zusätzliche Anmeldefrist ist nicht genannt.",
+      "deadline": null,
+      "source": "https://games.nrw/im-gespraech/"
+    },
+    {
       "id": "gametechathon-nrw-2027",
       "name": "GameTechathon.NRW 2027",
       "start": "2027-01-22T00:00:00+01:00",
@@ -78,6 +91,19 @@
       "registration": "Zusage über Meetup; Präsentationsanmeldung vor Ort ab 19:15 Uhr.",
       "deadline": null,
       "source": "https://www.meetup.com/de-de/gamedevtreff-ruhrpott/"
+    },
+    {
+      "id": "games-link-nrw-2027",
+      "name": "games.LINK.nrw 2027",
+      "start": "2027-04-06T13:00:00+02:00",
+      "end": null,
+      "venue": "Playground, Ubisoft, Luise-Rainer-Straße 7",
+      "city": "Düsseldorf",
+      "category": "Branchenevent & Networking",
+      "relevance": "Kuratiertes Branchennetzwerk mit Projektvorstellungen ausgewählter Unternehmen, Impulsvorträgen und viel Raum für direkten Austausch. Der Termin ist ausdrücklich auch für Nichtmitglieder offen und eignet sich für Kontakte zu NRW-Studios, Publishern und möglichen Partnern für WODA.",
+      "registration": "games.LINK.nrw beginnt um 13:00 Uhr und ist auch für Nichtmitglieder offen; die Mitgliederversammlung ab 11:00 Uhr richtet sich an Mitglieder. Anmeldung, Endzeit und Ticketfrist für 2027 sind noch nicht veröffentlicht.",
+      "deadline": null,
+      "source": "https://games.nrw/branchenkalender/"
     },
     {
       "id": "gamescom-dev-2027",
