@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "events": [
     {
       "id": "womenize-nrw-2026",
@@ -91,6 +91,19 @@
       "registration": "Zusage über Meetup; Präsentationsanmeldung vor Ort ab 19:15 Uhr.",
       "deadline": null,
       "source": "https://www.meetup.com/de-de/gamedevtreff-ruhrpott/"
+    },
+    {
+      "id": "cgl-open-lab-winter-2027",
+      "name": "Open Lab: Winter Term 2026/27",
+      "start": "2027-02-11T18:00:00+01:00",
+      "end": "2027-02-11T23:00:00+01:00",
+      "venue": "Cologne Game Lab, Schanzenstraße 28",
+      "city": "Köln",
+      "category": "Showcase & Networking",
+      "relevance": "Öffentliches Entwickler-Showcase mit aktuellen Spielprojekten, Prototypen und Abschlussarbeiten des Cologne Game Lab. Branchenprofis sind ausdrücklich eingeladen, Spiele anzutesten und die kreative Community kennenzulernen – interessant für neue Kontakte, Talente, Projektideen und einen direkten Blick auf experimentelle Entwicklungsansätze.",
+      "registration": "Eintritt und Anmeldung werden auf der offiziellen Veranstaltungsseite nicht gesondert genannt; laut Cologne Game Lab sind Games-Professionals, Artists, Studierende, Alumni und weitere Interessierte willkommen. Game Exhibition & Showcase mit Getränken von 18:00 bis 23:00 Uhr.",
+      "deadline": null,
+      "source": "https://colognegamelab.de/events/event/open-lab-2025-26/"
     },
     {
       "id": "games-link-nrw-2027",
