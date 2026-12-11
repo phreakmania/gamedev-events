@@ -1,19 +1,6 @@
 {
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "events": [
-    {
-      "id": "womenize-nrw-2026",
-      "name": "Womenize! NRW Chapter",
-      "start": "2026-12-07T10:00:00+01:00",
-      "end": "2026-12-07T20:00:00+01:00",
-      "venue": "STARTPLATZ Köln, Im Mediapark 5",
-      "city": "Köln",
-      "category": "Konferenz & Workshops",
-      "relevance": "Ganztägiges Games-&-Tech-Festival mit konkreten Sessions zu Indie-Studiogründung, Pitching, Games-Förderung und Netzwerken in NRW, Fehlern regionaler Indie-Studios, Sounddesign als Produkt- und Marketingfaktor sowie Führung und Branchenentwicklung. Ergänzt durch praktische Workshops und Networking bis 20:00 Uhr.",
-      "registration": "Tickets über Eventbrite; Einlass und Registrierung ab 09:30 Uhr, Programm 10:00–18:00 Uhr, Networking 18:00–20:00 Uhr. Beim gemeinsamen Kauf von mindestens zwei Tickets mit einem cis-männlichen Ally gilt laut Veranstalter 25 % Ermäßigung; keine Ticketfrist genannt.",
-      "deadline": null,
-      "source": "https://www.womenize.net/womenize-nrw-chapter-dec-7-2026-cologne/"
-    },
     {
       "id": "dep-2026",
       "name": "Deutscher Entwicklerpreis 2026",
@@ -39,6 +26,19 @@
       "registration": "Zusage über Meetup; keine Anmeldefrist oder Teilnahmegebühr genannt.",
       "deadline": null,
       "source": "https://www.meetup.com/gamecreatorscologne/events/317524931/"
+    },
+    {
+      "id": "ggj-from-jam-to-launch-2026",
+      "name": "From Jam to Launch: Turning Your Jam Prototype into a Real Game",
+      "start": "2026-12-11T18:00:00+01:00",
+      "end": null,
+      "venue": "Online-Webinar von Global Game Jam",
+      "city": "Digital Only",
+      "category": "Publishing & Vermarktung",
+      "relevance": "Praxisnahes Webinar zur Frage, wie ein vielversprechender Game-Jam-Prototyp zu einem kommerziell tragfähigen Indie-Spiel weiterentwickelt wird. Behandelt Potenzialbewertung, erste Spieler mit kleinem Budget, Community-Aufbau, Monetarisierung und Markteintritt – unmittelbar relevant für kleinere kommerzielle Spiele und die Vermarktungsplanung rund um WODA.",
+      "registration": "Kosten oder eine feste Anmeldefrist werden nicht genannt. Registrierung erfolgt über die offizielle Luma-Seite; das Live-Webinar beginnt bereits am 11. Dezember 2026 um 18:00 Uhr MEZ.",
+      "deadline": null,
+      "source": "https://luma.com/aer52uae"
     },
     {
       "id": "gamedevtreff-bochum-2027-01",
