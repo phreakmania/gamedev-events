@@ -1,19 +1,6 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "events": [
-    {
-      "id": "dep-2026",
-      "name": "Deutscher Entwicklerpreis 2026",
-      "start": "2026-12-08T16:30:00+01:00",
-      "end": "2026-12-09T02:30:00+01:00",
-      "venue": "Gürzenich, Martinstraße 29–37",
-      "city": "Köln",
-      "category": "Branchenevent & Networking",
-      "relevance": "Networking-Dinner, Preisverleihung und After-Show-Party mit Studios, Indie-Teams, Publishern und weiteren Akteuren der deutschsprachigen Gamesbranche.",
-      "registration": "Tickets: Start-ups/Studierende 125 €, Professionals 169 €, VIP 249 €, jeweils zzgl. MwSt. Enthalten sind Preisverleihung, After-Show-Party, Buffet und Getränke.",
-      "deadline": null,
-      "source": "https://deutscherentwicklerpreis.de/tickets/"
-    },
     {
       "id": "game-creators-2026-12",
       "name": "Game Creators Meetup #09",
