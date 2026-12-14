@@ -1,19 +1,6 @@
 {
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "events": [
-    {
-      "id": "game-creators-2026-12",
-      "name": "Game Creators Meetup #09",
-      "start": "2026-12-10T19:00:00+01:00",
-      "end": "2026-12-10T21:00:00+01:00",
-      "venue": "SOLIT Marketing, Kutscherhaus, Roonstraße 11",
-      "city": "Köln",
-      "category": "Indie-Meetup & Networking",
-      "relevance": "Jahresabschluss-Treffen für Entwickler, Game Designer, Artists und weitere Games-Schaffende in exklusiv verfügbarer Location. Eigene Projekte und Fortschritte können gezeigt oder vorgestellt werden; im Mittelpunkt stehen Austausch, Ideen und professionelles Networking.",
-      "registration": "Zusage über Meetup; keine Anmeldefrist oder Teilnahmegebühr genannt.",
-      "deadline": null,
-      "source": "https://www.meetup.com/gamecreatorscologne/events/317524931/"
-    },
     {
       "id": "ggj-from-jam-to-launch-2026",
       "name": "From Jam to Launch: Turning Your Jam Prototype into a Real Game",
@@ -26,6 +13,19 @@
       "registration": "Kosten oder eine feste Anmeldefrist werden nicht genannt. Registrierung erfolgt über die offizielle Luma-Seite; das Live-Webinar beginnt bereits am 11. Dezember 2026 um 18:00 Uhr MEZ.",
       "deadline": null,
       "source": "https://luma.com/aer52uae"
+    },
+    {
+      "id": "media-games-inforunde-2026",
+      "name": "MEDIA „Video Games & Immersive Content Development“: Inforunde",
+      "start": "2026-12-15T14:00:00+01:00",
+      "end": null,
+      "venue": "Online-Inforunde des Creative Europe Desk NRW",
+      "city": "Digital Only",
+      "category": "Förderung & Finanzierung",
+      "relevance": "Offizielle Inforunde zur europäischen Entwicklungsförderung „Video Games and Immersive Content Development“. Förderfähig sind narrative Spiele und interaktive narrative immersive Inhalte; möglich sind bis zu 200.000 € Entwicklungsförderung. Besonders relevant, wenn WODA oder ein kleineres kommerzielles Spiel einen ausreichend starken narrativen Kern erhält und eine spätere Förderbewerbung vorbereitet werden soll.",
+      "registration": "Online-Anmeldung bis einschließlich 14. Dezember 2026; den Zugangslink versendet der Veranstalter kurz vor Beginn. Die eigentliche Förder-Einreichfrist endet am 2. Februar 2027. Eine Teilnahmegebühr wird nicht genannt; vorab wird die Aufzeichnung des EACEA-Webinars empfohlen.",
+      "deadline": "2026-12-14T23:59:59+01:00",
+      "source": "https://www.filmstiftung.de/aktuelles/media-video-games-immersive-content-development-inforunde-am-15-dezember"
     },
     {
       "id": "gamedevtreff-bochum-2027-01",
