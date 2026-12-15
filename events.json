@@ -1,19 +1,6 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "events": [
-    {
-      "id": "ggj-from-jam-to-launch-2026",
-      "name": "From Jam to Launch: Turning Your Jam Prototype into a Real Game",
-      "start": "2026-12-11T18:00:00+01:00",
-      "end": null,
-      "venue": "Online-Webinar von Global Game Jam",
-      "city": "Digital Only",
-      "category": "Publishing & Vermarktung",
-      "relevance": "Praxisnahes Webinar zur Frage, wie ein vielversprechender Game-Jam-Prototyp zu einem kommerziell tragfähigen Indie-Spiel weiterentwickelt wird. Behandelt Potenzialbewertung, erste Spieler mit kleinem Budget, Community-Aufbau, Monetarisierung und Markteintritt – unmittelbar relevant für kleinere kommerzielle Spiele und die Vermarktungsplanung rund um WODA.",
-      "registration": "Kosten oder eine feste Anmeldefrist werden nicht genannt. Registrierung erfolgt über die offizielle Luma-Seite; das Live-Webinar beginnt bereits am 11. Dezember 2026 um 18:00 Uhr MEZ.",
-      "deadline": null,
-      "source": "https://luma.com/aer52uae"
-    },
     {
       "id": "media-games-inforunde-2026",
       "name": "MEDIA „Video Games & Immersive Content Development“: Inforunde",
