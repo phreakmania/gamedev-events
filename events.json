@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "events": [
     {
       "id": "media-games-inforunde-2026",
@@ -78,6 +78,19 @@
       "registration": "Eintritt und Anmeldung werden auf der offiziellen Veranstaltungsseite nicht gesondert genannt; laut Cologne Game Lab sind Games-Professionals, Artists, Studierende, Alumni und weitere Interessierte willkommen. Game Exhibition & Showcase mit Getränken von 18:00 bis 23:00 Uhr.",
       "deadline": null,
       "source": "https://colognegamelab.de/events/event/open-lab-2025-26/"
+    },
+    {
+      "id": "gamedevs-nrw-2027-02",
+      "name": "GameDevs NRW",
+      "start": "2027-02-18T17:30:00+01:00",
+      "end": "2027-02-18T21:45:00+01:00",
+      "venue": "Zentralbibliothek Düsseldorf, Reallabor, Konrad-Adenauer-Platz 1",
+      "city": "Düsseldorf",
+      "category": "Entwickler-Networking",
+      "relevance": "Offizielles Netzwerktreffen der regionalen GAMEDEVS.NRW-Community für Spieleentwickler, Unternehmen, Studierende und weitere Games-Schaffende. Der Austausch zwischen digitalen und analogen Spieleprojekten bietet eine gute Gelegenheit, Kontakte in der NRW-Entwicklerszene aufzubauen und WODA oder kleinere Projekte mit Entwicklerinnen und Entwicklern sowie möglichen Partnern zu besprechen.",
+      "registration": "Anmeldung, Tickets, Kosten und eine mögliche Einreichungs- oder Showcase-Frist sind noch nicht veröffentlicht. Die offizielle Veranstaltungsseite der Stadt bestätigt derzeit Termin, Uhrzeit und Veranstaltungsort.",
+      "deadline": null,
+      "source": "https://www.duesseldorf.de/stadtbuechereien/veranstaltungen/veranstaltungsdetails/newsdetail/18022027-gamedevs-nrw"
     },
     {
       "id": "games-link-nrw-2027",
