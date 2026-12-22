@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "events": [
+    {
+      "id": "games-nrw-foerderung-2027",
+      "name": "games.nrw im Gespräch: Update für die Landes-Gamesförderung",
+      "start": "2027-01-06T15:00:00+01:00",
+      "end": null,
+      "venue": "games.nrw-Discord",
+      "city": "Digital Only",
+      "category": "Förderung & Networking",
+      "relevance": "Direkter Fachaustausch über Erfahrungen mit der aktuellen Landesförderung, moderne Förderrichtlinien und das Zusammenspiel von Landes- und Bundesförderung. Für WODA und den geplanten Studioaufbau besonders relevant, um Förderfähigkeit, Anforderungen und mögliche Verbesserungen aus Sicht anderer NRW-Studios frühzeitig einzuordnen.",
+      "registration": "Exklusiv für Mitglieder von games.nrw auf dem Verbands-Discord; auch außerordentliche, beitragsfreie Mitglieder haben Zugang. Eine gesonderte Anmeldung oder Frist ist nicht genannt.",
+      "deadline": null,
+      "source": "https://games.nrw/im-gespraech/"
+    },
     {
       "id": "gamedevtreff-bochum-2027-01",
       "name": "GameDevTreff Ruhrpott",
