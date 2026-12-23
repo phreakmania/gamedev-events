@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "events": [
     {
       "id": "games-nrw-foerderung-2027",
@@ -13,6 +13,19 @@
       "registration": "Exklusiv für Mitglieder von games.nrw auf dem Verbands-Discord; auch außerordentliche, beitragsfreie Mitglieder haben Zugang. Eine gesonderte Anmeldung oder Frist ist nicht genannt.",
       "deadline": null,
       "source": "https://games.nrw/im-gespraech/"
+    },
+    {
+      "id": "game-creators-cologne-2027-01",
+      "name": "Game Creators Cologne Meetup",
+      "start": "2027-01-07T19:00:00+01:00",
+      "end": null,
+      "venue": "Lost Level, Kyffhäuserstraße 39",
+      "city": "Köln",
+      "category": "Entwickler-Networking",
+      "relevance": "Offenes Networking für Programmierung, Game Design, Art und weitere Games-Disziplinen mit dem ausdrücklichen Ziel, Branchenkontakte oder Mitwirkende für kommende Projekte zu finden. Damit eignet sich der Abend für Austausch zu WODA, Indie-Produktion und möglichen lokalen Kooperationen.",
+      "registration": "Auf der offiziellen Veranstaltungsseite sind keine Teilnahmegebühr, Anmeldefrist oder Endzeit genannt. Der Veranstalter verweist für künftige Treffen zusätzlich auf die Game-Creators-Cologne-Gruppe bei Meetup.",
+      "deadline": null,
+      "source": "https://lostlevel.bar/events/game-creators-cologne-meetup/var/ri-7.l-L1/"
     },
     {
       "id": "gamedevtreff-bochum-2027-01",
@@ -52,6 +65,19 @@
       "registration": "Kostenfrei; mindestens 18 Jahre, fester Wohnsitz in NRW und erste Erfahrung in Games-Entwicklung, Game Design oder Storytelling. Einzelanmeldung, Teams werden vor Ort zusammengestellt; maximal 40 Teilnehmende. Verpflegung und einfache Schlafmöglichkeit vor Ort inklusive, eigene Hardware und Schlafausstattung erforderlich. Genaue Tageszeiten werden noch veröffentlicht.",
       "deadline": "2027-01-15T23:59:59+01:00",
       "source": "https://www.fit.fraunhofer.de/de/events/gametechathon2027.html"
+    },
+    {
+      "id": "ggj-sae-bochum-2027",
+      "name": "GGJ27 SAE Institute Bochum",
+      "start": "2027-01-29T17:30:00+01:00",
+      "end": "2027-01-31T18:00:00+01:00",
+      "venue": "SAE Institute Bochum, Springerplatz 1",
+      "city": "Bochum",
+      "category": "Game Jam",
+      "relevance": "48-stündiger Global Game Jam mit Entwicklung eines vollständigen Spiels, Betreuung durch Fachbereichsteams und direktem Austausch mit anderen Kreativen. Vor Ort stehen Arbeitsplätze, mehrere Engines sowie acht Windows- und zusätzliche Mac-Rechner bereit; besonders nützlich für schnelles Prototyping, Teamarbeit und neue Kontakte in der Ruhrgebiets-Szene.",
+      "registration": "Teilnahme über die offizielle GGJ-Seite nach Anmeldung beziehungsweise Login; kostenfrei, ab 18 Jahren, offen für alle und auf 75 Personen begrenzt. Reine Präsenzveranstaltung; Schlafräume sind vorhanden, Schlafsack und Isomatte müssen mitgebracht werden. Eine feste Anmeldefrist ist nicht genannt.",
+      "deadline": null,
+      "source": "https://globalgamejam.org/jam-sites/2027/ggj27-sae-institute-bochum"
     },
     {
       "id": "gamedevtreff-bochum-2027-02",
