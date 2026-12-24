@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "events": [
     {
       "id": "games-nrw-foerderung-2027",
@@ -78,6 +78,19 @@
       "registration": "Teilnahme über die offizielle GGJ-Seite nach Anmeldung beziehungsweise Login; kostenfrei, ab 18 Jahren, offen für alle und auf 75 Personen begrenzt. Reine Präsenzveranstaltung; Schlafräume sind vorhanden, Schlafsack und Isomatte müssen mitgebracht werden. Eine feste Anmeldefrist ist nicht genannt.",
       "deadline": null,
       "source": "https://globalgamejam.org/jam-sites/2027/ggj27-sae-institute-bochum"
+    },
+    {
+      "id": "ggj-sickhouse-enschede-2027",
+      "name": "Global Game Jam 2027 – Sickhouse",
+      "start": "2027-01-29T18:00:00+01:00",
+      "end": "2027-01-31T18:00:00+01:00",
+      "venue": "Sickhouse, Oldenzaalsestraat 128",
+      "city": "Enschede (Niederlande)",
+      "category": "Game Jam",
+      "relevance": "Dreitägiger Präsenz-Jam zum gemeinsamen Prototyping. Sickhouse nennt Godot ausdrücklich als mögliche Engine. Eine Alternative zum zeitgleichen Jam in Bochum, um eine kleine Spielidee umzusetzen und Kontakte zur niederländischen Entwicklerszene zu knüpfen.",
+      "registration": "Kostenlos, ab 18 Jahren, maximal 50 Plätze. Anmeldung über die offizielle Global-Game-Jam-Seite; keine feste Anmeldefrist veröffentlicht. Englisch oder Niederländisch. Keine Übernachtung vor Ort.",
+      "deadline": null,
+      "source": "https://globalgamejam.org/jam-sites/2027/ggj27-sickhouse"
     },
     {
       "id": "gamedevtreff-bochum-2027-02",
