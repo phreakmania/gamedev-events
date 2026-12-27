@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "events": [
     {
       "id": "games-nrw-foerderung-2027",
@@ -91,6 +91,19 @@
       "registration": "Kostenlos, ab 18 Jahren, maximal 50 Plätze. Anmeldung über die offizielle Global-Game-Jam-Seite; keine feste Anmeldefrist veröffentlicht. Englisch oder Niederländisch. Keine Übernachtung vor Ort.",
       "deadline": null,
       "source": "https://globalgamejam.org/jam-sites/2027/ggj27-sickhouse"
+    },
+    {
+      "id": "game-foerderwebinar-nrw-2027",
+      "name": "Games-Förderung in Deutschland – Vertiefung NRW, Hessen und Rheinland-Pfalz",
+      "start": "2027-02-01T13:00:00+01:00",
+      "end": "2027-02-01T14:30:00+01:00",
+      "venue": "Zoom (game – Verband der deutschen Games-Branche)",
+      "city": "Digital Only",
+      "category": "Förderung",
+      "relevance": "Deutschsprachiges Förderwebinar mit Raum für Fragen an die regionalen Förderstellen, darunter die Film- und Medienstiftung NRW. Für kleinere kommerzielle Spiele und WODA relevant, um passende Förderphasen und die Vorbereitung eines Antrags zu klären.",
+      "registration": "Auch für Nichtmitglieder offen. Anmeldung über den Zoom-Link beim Termin 1. Februar auf der Veranstalterseite. Eine separate Anmeldefrist ist nicht veröffentlicht.",
+      "deadline": null,
+      "source": "https://www.game.de/webinar-reihe-games-foerderung-2027/"
     },
     {
       "id": "gamedevtreff-bochum-2027-02",
