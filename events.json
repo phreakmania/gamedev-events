@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "events": [
     {
       "id": "games-nrw-foerderung-2027",
@@ -130,6 +130,19 @@
       "registration": "Eintritt und Anmeldung werden auf der offiziellen Veranstaltungsseite nicht gesondert genannt; laut Cologne Game Lab sind Games-Professionals, Artists, Studierende, Alumni und weitere Interessierte willkommen. Game Exhibition & Showcase mit Getränken von 18:00 bis 23:00 Uhr.",
       "deadline": null,
       "source": "https://colognegamelab.de/events/event/open-lab-2025-26/"
+    },
+    {
+      "id": "soilscape-game-jam-2027",
+      "name": "SOILSCAPE Hackathon Deutschland 2027",
+      "start": "2027-02-12T19:00:00+01:00",
+      "end": "2027-02-14T19:00:00+01:00",
+      "venue": "Online (SOILSCAPE / Cologne Game Lab)",
+      "city": "Digital Only",
+      "category": "Game Jam",
+      "relevance": "48 Stunden für einen neuen spielbaren Prototyp zum Thema Boden; die Engine ist frei wählbar, etwa Godot. Für kleine Projekte ist der Weg vom Prototyp zur Veröffentlichung besonders interessant: Das Gewinnerteam erhält Unterstützung durch das Cologne Game Lab und eine Präsentationschance beim Soil Festival in Krefeld-Uerdingen.",
+      "registration": "Ab 18 Jahren mit Wohnsitz in Europa. Anmeldung über das Formular auf der offiziellen Jam-Seite; keine gesonderte Anmeldefrist genannt. Maßgeblich für die Einreichung ist das auf itch.io hinterlegte Zeitfenster (12.–14. Februar, jeweils 19 Uhr MEZ); der Regeltext nennt abweichende Daten.",
+      "deadline": "2027-02-14T19:00:00+01:00",
+      "source": "https://itch.io/jam/soilscape-deutschland-2027"
     },
     {
       "id": "gamedevs-nrw-2027-02",
