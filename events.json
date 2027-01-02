@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "events": [
     {
       "id": "games-nrw-foerderung-2027",
@@ -158,6 +158,19 @@
       "source": "https://www.duesseldorf.de/stadtbuechereien/veranstaltungen/veranstaltungsdetails/newsdetail/18022027-gamedevs-nrw"
     },
     {
+      "id": "indie-hub-koeln-2027-02-21",
+      "name": "INDIE Hub – Indie Developer Stammtisch",
+      "start": "2027-02-21T17:00:00+01:00",
+      "end": null,
+      "venue": "Die Wohngemeinschaft, Richard-Wagner-Straße 39",
+      "city": "Köln",
+      "category": "Projektfeedback & Networking",
+      "relevance": "Treffen für Indie-Entwickler:innen zum Austausch, für Projektfeedback und zum Knüpfen von Kontakten. Das Format eignet sich, um einen WODA-Prototyp vorzustellen, Rückmeldungen einzuholen und mögliche Mitstreiter:innen für kleinere Spiele kennenzulernen.",
+      "registration": "Kostenloses Ticket über die Veranstalterseite. Keine feste Anmelde- oder Einreichungsfrist und keine Endzeit veröffentlicht.",
+      "deadline": null,
+      "source": "https://tickets.indiehub.de/event/indie-hub-december-onsite-regulars-table-cologne-iwo1ix"
+    },
+    {
       "id": "games-link-nrw-2027",
       "name": "games.LINK.nrw 2027",
       "start": "2027-04-06T13:00:00+02:00",
@@ -171,6 +184,45 @@
       "source": "https://games.nrw/branchenkalender/"
     },
     {
+      "id": "indie-hub-koeln-2027-04-18",
+      "name": "INDIE Hub – Indie Developer Stammtisch",
+      "start": "2027-04-18T17:00:00+02:00",
+      "end": null,
+      "venue": "Die Wohngemeinschaft, Richard-Wagner-Straße 39",
+      "city": "Köln",
+      "category": "Projektfeedback & Networking",
+      "relevance": "Treffen für Indie-Entwickler:innen zum Austausch, für Projektfeedback und zum Knüpfen von Kontakten. Das Format eignet sich, um einen WODA-Prototyp vorzustellen, Rückmeldungen einzuholen und mögliche Mitstreiter:innen für kleinere Spiele kennenzulernen.",
+      "registration": "Kostenloses Ticket über die Veranstalterseite. Keine feste Anmelde- oder Einreichungsfrist und keine Endzeit veröffentlicht.",
+      "deadline": null,
+      "source": "https://tickets.indiehub.de/event/indie-hub-april-onsite-regulars-table-cologne-7jl1yc"
+    },
+    {
+      "id": "indie-hub-koeln-2027-06-20",
+      "name": "INDIE Hub – Indie Developer Stammtisch",
+      "start": "2027-06-20T17:00:00+02:00",
+      "end": null,
+      "venue": "Die Wohngemeinschaft, Richard-Wagner-Straße 39",
+      "city": "Köln",
+      "category": "Projektfeedback & Networking",
+      "relevance": "Treffen für Indie-Entwickler:innen zum Austausch, für Projektfeedback und zum Knüpfen von Kontakten. Das Format eignet sich, um einen WODA-Prototyp vorzustellen, Rückmeldungen einzuholen und mögliche Mitstreiter:innen für kleinere Spiele kennenzulernen.",
+      "registration": "Kostenloses Ticket über die Veranstalterseite. Keine feste Anmelde- oder Einreichungsfrist und keine Endzeit veröffentlicht.",
+      "deadline": null,
+      "source": "https://tickets.indiehub.de/event/indie-hub-june-onsite-regulars-table-cologne-dfz85n"
+    },
+    {
+      "id": "indie-hub-koeln-2027-08-22",
+      "name": "INDIE Hub – Indie Developer Stammtisch vor der gamescom dev",
+      "start": "2027-08-22T17:00:00+02:00",
+      "end": null,
+      "venue": "Die Wohngemeinschaft, Richard-Wagner-Straße 39",
+      "city": "Köln",
+      "category": "Projektfeedback & Networking",
+      "relevance": "Eigenständiges Treffen von INDIE Hub am Vorabend der gamescom dev mit Fokus auf internationale Vernetzung. Gelegenheit, vor der Konferenz Kontakte für WODA zu knüpfen und Projektideen zu besprechen.",
+      "registration": "Kostenloses Ticket über die Veranstalterseite. Keine feste Anmelde- oder Einreichungsfrist und keine Endzeit veröffentlicht.",
+      "deadline": null,
+      "source": "https://tickets.indiehub.de/event/indie-hub-august-onsite-regulars-table-cologne-07yo5d"
+    },
+    {
       "id": "gamescom-dev-2027",
       "name": "gamescom dev 2027",
       "start": "2027-08-23T00:00:00+02:00",
@@ -182,6 +234,32 @@
       "registration": "Save-the-Date für den 23.–24. August 2027; Ticketverkauf, Preise sowie der Call for Indies und weitere Einreichungsfristen für 2027 sind auf der offiziellen Konferenzseite noch nicht veröffentlicht.",
       "deadline": null,
       "source": "https://dev.gamescom.global/conference/"
+    },
+    {
+      "id": "indie-hub-koeln-2027-10-24",
+      "name": "INDIE Hub – Indie Developer Stammtisch",
+      "start": "2027-10-24T17:00:00+02:00",
+      "end": null,
+      "venue": "Die Wohngemeinschaft, Richard-Wagner-Straße 39",
+      "city": "Köln",
+      "category": "Projektfeedback & Networking",
+      "relevance": "Treffen für Indie-Entwickler:innen zum Austausch, für Projektfeedback und zum Knüpfen von Kontakten. Das Format eignet sich, um einen WODA-Prototyp vorzustellen, Rückmeldungen einzuholen und mögliche Mitstreiter:innen für kleinere Spiele kennenzulernen.",
+      "registration": "Kostenloses Ticket über die Veranstalterseite. Keine feste Anmelde- oder Einreichungsfrist und keine Endzeit veröffentlicht.",
+      "deadline": null,
+      "source": "https://tickets.indiehub.de/event/indie-hub-octoberonsite-regulars-table-cologne-k-u7nkkw"
+    },
+    {
+      "id": "indie-hub-koeln-2027-12-19",
+      "name": "INDIE Hub – Indie Developer Stammtisch",
+      "start": "2027-12-19T17:00:00+01:00",
+      "end": null,
+      "venue": "Die Wohngemeinschaft, Richard-Wagner-Straße 39",
+      "city": "Köln",
+      "category": "Projektfeedback & Networking",
+      "relevance": "Treffen für Indie-Entwickler:innen zum Austausch, für Projektfeedback und zum Knüpfen von Kontakten. Das Format eignet sich, um einen WODA-Prototyp vorzustellen, Rückmeldungen einzuholen und mögliche Mitstreiter:innen für kleinere Spiele kennenzulernen.",
+      "registration": "Kostenloses Ticket über die Veranstalterseite. Keine feste Anmelde- oder Einreichungsfrist und keine Endzeit veröffentlicht.",
+      "deadline": null,
+      "source": "https://tickets.indiehub.de/event/indie-hub-december-onsite-regulars-table-cologne-gecmmg"
     }
   ]
 }
